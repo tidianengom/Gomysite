@@ -1,0 +1,537 @@
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #F5F0E8;
+      --black: #0E0E0E;
+      --green: #22C55E;
+      --green-dark: #16a34a;
+      --purple: #7C3AED;
+      --purple-light: #A855F7;
+      --white: #FFFFFF;
+      --gray: #6B7280;
+      --card-bg: #FFFFFF;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--black);
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 3rem;
+      padding: 5rem 6rem;
+      min-height: 420px;
+    }
+
+    .hero-text h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(3.2rem, 4vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--black);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-text p {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.65;
+      max-width: 460px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: var(--black);
+      border: none;
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--green-dark); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--black);
+      border: 2px solid var(--black);
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { background: var(--black); color: var(--white); }
+
+    .hero-badges {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .hero-badge svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .hero-image {
+      border-radius: 16px;
+      overflow: hidden;
+      height: 320px;
+      background: linear-gradient(135deg, #5B21B6 0%, #7C3AED 40%, #C026D3 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-image-inner {
+      width: 90%;
+      height: 90%;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #4C1D95 0%, #6D28D9 50%, #9333EA 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.15);
+      font-size: 5rem;
+    }
+
+    /* sparkle decorations */
+    .spark {
+      position: absolute;
+      background: #fff;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    .spark-1 { width: 12px; height: 12px; top: 18%; right: 28%; }
+    .spark-2 { width: 8px; height: 8px; top: 30%; right: 20%; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.4); }
+    }
+
+    /* ─── STATS SECTION ─── */
+    .stats-section {
+      background: linear-gradient(135deg, #7C3AED 0%, #9333EA 50%, #D946EF 100%);
+      padding: 5rem 6rem;
+      text-align: center;
+    }
+
+    .stats-section h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 0.9rem;
+    }
+
+    .stats-section .subtitle {
+      color: rgba(255,255,255,0.85);
+      font-weight: 500;
+      font-size: 1rem;
+      max-width: 520px;
+      margin: 0 auto 3rem;
+      line-height: 1.6;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 3rem;
+    }
+
+    .stat-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 2rem 1.5rem;
+      text-align: left;
+    }
+
+    .stat-card .stat-number {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 2.5vw, 2.6rem);
+      font-weight: 800;
+      color: var(--black);
+      margin-bottom: 0.6rem;
+    }
+
+    .stat-card .stat-desc {
+      font-size: 0.9rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+
+    /* ─── COURSES ─── */
+    .courses-section {
+      background: var(--black);
+      padding: 5rem 6rem;
+    }
+
+    .courses-section h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: var(--white);
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .course-card {
+      background: #1A1A1A;
+      border: 1px solid #2A2A2A;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    .course-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--purple-light);
+    }
+
+    .course-thumb {
+      height: 180px;
+      background: linear-gradient(135deg, #2D1B69 0%, #4C1D95 50%, #6D28D9 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      position: relative;
+    }
+
+    .course-thumb-icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .course-thumb-icon svg {
+      width: 28px;
+      height: 28px;
+      fill: white;
+    }
+
+    .course-badge {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .badge-intro { background: #7C3AED; color: #fff; }
+    .badge-advanced { background: #2563EB; color: #fff; }
+
+    .course-body {
+      padding: 1.5rem;
+    }
+
+    .course-body h3 {
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .course-body p {
+      font-size: 0.88rem;
+      color: #9CA3AF;
+      line-height: 1.55;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-learn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 0.75rem;
+      border: 1px solid #374151;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .btn-learn:hover { background: var(--purple); border-color: var(--purple); }
+
+    /* ─── WHY SECTION ─── */
+    .why-section {
+      background: var(--cream);
+      padding: 5rem 6rem;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .why-left h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.6rem, 2.5vw, 2rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .why-left p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.65;
+      margin-bottom: 1.75rem;
+    }
+
+    .why-right {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 4rem;
+    }
+
+    .why-stat .num {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--black);
+      margin-bottom: 0.3rem;
+    }
+
+    .why-stat .label {
+      font-size: 0.88rem;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* ─── CTA ─── */
+    .cta-section {
+      background: var(--black);
+      padding: 5rem 6rem;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 0.8rem;
+    }
+
+    .cta-section p {
+      color: rgba(255,255,255,0.7);
+      font-size: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid var(--white);
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-outline-white:hover { background: var(--white); color: var(--black); }
+
+     /* WhatsApp bubble */
+    .whatsapp-container{
+      position:fixed;
+      right:30px;
+      bottom:30px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      z-index:999;
+    }
+
+    .whatsapp-text{
+      background:#2ecc71;
+      color:#fff;
+      padding:18px 28px;
+      border-radius:24px;
+      font-size:14px;
+      font-weight: bold;
+      box-shadow:0 4px 10px rgba(0,0,0,0.15);
+      position:relative;
+      text-align:center;
+      line-height:1.4;
+    }
+
+    .whatsapp-text::after{
+      content:"";
+      position:absolute;
+      right:-12px;
+      top:50%;
+      transform:translateY(-50%);
+      border-width:10px 0 10px 14px;
+      border-style:solid;
+      border-color:transparent transparent transparent #2ecc71;
+    }
+
+    .whatsapp-btn{
+      width:58px;
+      height:58px;
+      background:#25D366;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:#fff;
+      font-size:30px;
+      text-decoration:none;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+    
+    /* ─── FOOTER ─── */
+    footer {
+      background: #0A0A0A;
+      padding: 4rem 6rem 2rem;
+      color: var(--white);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand .logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+    }
+
+    .logo-accent { color: #E11D48; }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      color: #9CA3AF;
+      line-height: 1.6;
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-col h4 {
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--white);
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-col a {
+      display: block;
+      color: #9CA3AF;
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+      transition: color 0.2s;
+    }
+    .footer-col a:hover { color: var(--white); }
+
+    .footer-bottom {
+      border-top: 1px solid #1F1F1F;
+      padding-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-bottom p {
+      font-size: 0.82rem;
+      color: #6B7280;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .social-links span {
+      font-size: 0.82rem;
+      color: #6B7280;
+      margin-right: 0.5rem;
+    }
+
+    .social-icon {
+      width: 34px;
+      height: 34px;
+      border: 1px solid #2A2A2A;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .social-icon:hover { border-color: #6B7280; background: #1A1A1A; }
+    .social-icon svg { width: 16px; height: 16px; fill: #9CA3AF; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding: 3rem 2rem; }
+      .hero-image { display: none; }
+      .stats-section, .courses-section, .why-section, .cta-section, footer { padding: 3rem 2rem; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .courses-grid { grid-template-columns: 1fr; }
+      .why-section { grid-template-columns: 1fr; gap: 2rem; }
+      .why-right { grid-template-columns: 1fr 1fr; }
+      .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+    }

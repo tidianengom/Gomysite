@@ -1,0 +1,286 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header et Navigation */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+            justify-content: center;
+            margin-top: 2vh;
+           
+            
+        }
+
+        .logo img {
+            height: 18px;
+            width: 130px;
+            margin-top: -2vh;
+            cursor: pointer;
+        }
+
+        .left-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            justify-content: center;
+            white-space: nowrap;
+            
+            
+        }
+        .left-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            
+        }
+        .left-menu a:hover {
+            color: crimson;
+            border-bottom: 1px solid red;
+        }
+        .school {
+            color: #5146f5;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            white-space: nowrap;  
+            
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .nav-links img {
+            height: 15px;
+        }
+        #selectMenu {
+            border: none;
+            outline: none;
+            background: transparent;
+            width: 5vh;
+        }
+
+         /* Partie nos formations */
+    .nos-formations{
+      width: 100%;
+      max-width: 1800px;
+      margin: auto;
+      margin-top: 15vh;
+    }
+
+    .formation-item{
+      display: flex;
+      align-items: flex-start;
+      gap: 45px;
+      padding: 30px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .formation-item img{
+      width: 480px;
+      height: 270px;
+      object-fit: cover;
+      border-radius: 25px;
+      flex-shrink: 0;
+    }
+
+    .formation-content{
+      padding-top: 5px;
+    }
+
+    .formation-content h2{
+      font-size: 28px;
+      font-weight: 700;
+      color: #000;
+      margin-bottom: 18px;
+    }
+
+    .formation-content p{
+      font-size: 22px;
+      line-height: 1.7;
+      color: #111;
+      max-width: 850px;
+    }
+
+    .formation-content a{
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
+
+    .formation-content a:hover{
+      text-decoration: underline;
+    }
+
+     /* WhatsApp bubble */
+    .whatsapp-container{
+      position:fixed;
+      right:30px;
+      bottom:30px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      z-index:999;
+    }
+
+    .whatsapp-text{
+      background:#2ecc71;
+      color:#fff;
+      padding:18px 28px;
+      border-radius:24px;
+      font-size:14px;
+      font-weight: bold;
+      box-shadow:0 4px 10px rgba(0,0,0,0.15);
+      position:relative;
+      text-align:center;
+      line-height:1.4;
+    }
+
+    .whatsapp-text::after{
+      content:"";
+      position:absolute;
+      right:-12px;
+      top:50%;
+      transform:translateY(-50%);
+      border-width:10px 0 10px 14px;
+      border-style:solid;
+      border-color:transparent transparent transparent #2ecc71;
+    }
+
+    .whatsapp-btn{
+      width:58px;
+      height:58px;
+      background:#25D366;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:#fff;
+      font-size:30px;
+      text-decoration:none;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+     /* ─── FOOTER ─── */
+    footer {
+      background: #0A0A0A;
+      padding: 4rem 6rem 2rem;
+      color: var(--white);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand .logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      color: #fff;
+    }
+
+    .logo-accent { color: #E11D48; }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      color: #9CA3AF;
+      line-height: 1.6;
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-col h4 {
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #fff;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-col a {
+      display: block;
+      color: #9CA3AF;
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+      transition: color 0.2s;
+    }
+    .footer-col a:hover { color: var(--white); }
+
+    .footer-bottom {
+      border-top: 1px solid #1F1F1F;
+      padding-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-bottom p {
+      font-size: 0.82rem;
+      color: #6B7280;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .social-links span {
+      font-size: 0.82rem;
+      color: #6B7280;
+      margin-right: 0.5rem;
+    }
+
+    .social-icon {
+      width: 34px;
+      height: 34px;
+      border: 1px solid #2A2A2A;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .social-icon:hover { border-color: #6B7280; background: #1A1A1A; }
+    .social-icon svg { width: 16px; height: 16px; fill: #9CA3AF; }
